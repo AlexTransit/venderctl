@@ -16,8 +16,8 @@ import (
 	"github.com/AlexTransit/venderctl/internal/state"
 	tele_api "github.com/AlexTransit/venderctl/internal/tele/api"
 	"github.com/coreos/go-systemd/daemon"
-	"github.com/go-pg/pg/v9"
-	pg_types "github.com/go-pg/pg/v9/types"
+	"github.com/go-pg/pg/v10"
+	pg_types "github.com/go-pg/pg/v10/types"
 	"github.com/golang/protobuf/proto"
 	"github.com/juju/errors"
 )

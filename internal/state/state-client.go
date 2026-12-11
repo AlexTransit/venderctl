@@ -8,7 +8,7 @@ import (
 	"regexp"
 
 	vender_api "github.com/AlexTransit/vender/tele"
-	"github.com/go-pg/pg/v9"
+	"github.com/go-pg/pg/v10"
 )
 
 type Client struct {

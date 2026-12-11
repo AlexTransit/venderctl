@@ -18,7 +18,7 @@ import (
 	"github.com/AlexTransit/venderctl/cmd/venderctl/tax/cashless_tinkoff"
 	"github.com/AlexTransit/venderctl/internal/state"
 	"github.com/coreos/go-systemd/daemon"
-	"github.com/go-pg/pg/v9"
+	"github.com/go-pg/pg/v10"
 	"github.com/juju/errors"
 	// tele_config "github.com/AlexTransit/venderctl/internal/tele/config"
 )
@@ -74,7 +74,7 @@ func taxLoop(ctx context.Context) error {
 	randomString := time.Now().Format("20060102-150405")
 	worker := fmt.Sprintf("%s:%d:%s", hostname, os.Getpid(), randomString)
 
-	llSched := g.DB.Listen("tax_job_sched")
+	llSched := g.DB.Listen(ctx, "tax_job_sched")
 	defer llSched.Close()
 	chSched := llSched.Channel()
 

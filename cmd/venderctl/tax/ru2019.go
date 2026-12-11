@@ -11,7 +11,7 @@ import (
 	"github.com/AlexTransit/ru-nalog-go/umka"
 	vender_api "github.com/AlexTransit/vender/tele"
 	"github.com/AlexTransit/venderctl/internal/state"
-	"github.com/go-pg/pg/v9"
+	"github.com/go-pg/pg/v10"
 	"github.com/juju/errors"
 	// "github.com/temoto/ru-nalog-go/umka"
 )

@@ -14,7 +14,7 @@ import (
 	"github.com/AlexTransit/venderctl/internal/state"
 	tele_api "github.com/AlexTransit/venderctl/internal/tele/api"
 	"github.com/gin-gonic/gin"
-	"github.com/go-pg/pg/v9"
+	"github.com/go-pg/pg/v10"
 	"github.com/nikita-vanyasin/tinkoff"
 )
 

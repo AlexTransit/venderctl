@@ -4,7 +4,7 @@ import (
 	"github.com/AlexTransit/vender/log2"
 	vender_api "github.com/AlexTransit/vender/tele"
 	tele_api "github.com/AlexTransit/venderctl/internal/tele/api"
-	"github.com/go-pg/pg/v9"
+	"github.com/go-pg/pg/v10"
 	"github.com/temoto/alive/v2"
 )
 
